@@ -1,0 +1,20 @@
+{
+  "name": "Ramanahalli Helpline",
+  "short_name": "Ramanahalli",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6E8D4",
+  "theme_color": "#6fb24f",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

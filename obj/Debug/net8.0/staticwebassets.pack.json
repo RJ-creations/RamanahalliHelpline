@@ -1,0 +1,69 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\assets\\background.jpg",
+      "PackagePath": "staticwebassets\\assets\\background.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\assets\\icon-192.png",
+      "PackagePath": "staticwebassets\\assets\\icon-192.png"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\assets\\icon-512.png",
+      "PackagePath": "staticwebassets\\assets\\icon-512.png"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\assets\\siren_loud.mp3",
+      "PackagePath": "staticwebassets\\assets\\siren_loud.mp3"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\assets\\siren_loud.wav",
+      "PackagePath": "staticwebassets\\assets\\siren_loud.wav"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\assets\\siren_medium.mp3",
+      "PackagePath": "staticwebassets\\assets\\siren_medium.mp3"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\assets\\siren_medium.wav",
+      "PackagePath": "staticwebassets\\assets\\siren_medium.wav"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\firebase-messaging-sw.js",
+      "PackagePath": "staticwebassets\\firebase-messaging-sw.js"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Prajw\\Desktop\\village\\web_app\\RamanahalliHelpline_Final\\wwwroot\\manifest.json",
+      "PackagePath": "staticwebassets\\manifest.json"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RamanahalliHelpline.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.RamanahalliHelpline.props",
+      "PackagePath": "build\\RamanahalliHelpline.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.RamanahalliHelpline.props",
+      "PackagePath": "buildMultiTargeting\\RamanahalliHelpline.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.RamanahalliHelpline.props",
+      "PackagePath": "buildTransitive\\RamanahalliHelpline.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

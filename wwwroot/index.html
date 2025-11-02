@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ramanahalli Helpline</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="data:,">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+  <style>body{font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#fffaf0 0%,#f0f7ec 100%);} .card{background:white;border-radius:12px;padding:12px;}</style>
+</head>
+<body>
+  <div class="max-w-md mx-auto p-4">
+    <header class="flex items-center justify-between mb-4">
+      <div>
+        <div class="text-lg font-semibold">Ramanahalli Helpline</div>
+        <div class="text-xs">Ramanahalli, Tumkur · Emergency Alerts</div>
+      </div>
+      <div><button id="enable" class="px-3 py-1 bg-green-600 text-white rounded">Enable</button></div>
+    </header>
+
+    <main class="card">
+      <div class="text-center mb-4">If you need urgent help, press HELP NOW</div>
+      <div class="flex justify-center mb-4">
+        <button id="helpBtn" class="w-40 h-40 rounded-full bg-orange-500 text-white text-xl font-bold">HELP NOW</button>
+      </div>
+      <div id="alertsList"></div>
+    </main>
+  </div>
+
+  <audio id="sirenLoud" src="/assets/siren_loud.mp3" preload="auto"></audio>
+  <audio id="sirenMedium" src="/assets/siren_medium.mp3" preload="auto"></audio>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
