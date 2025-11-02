@@ -1,0 +1,12 @@
+# Ignore build folders
+bin/
+obj/
+
+# Ignore Firebase & private keys
+Keys/
+*.json
+
+# Ignore logs, temp files
+*.log
+*.db
+*.sqlite
